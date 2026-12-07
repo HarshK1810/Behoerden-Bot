@@ -23,14 +23,16 @@ Moving to Germany means dealing with a lot of paperwork, and the official inform
 
 ## Architecture
 
+```mermaid
 flowchart LR
-    subgraph Ingestion [Ingestion: run once]
-        A[Official pages] --> B[Scrape<br/>trafilatura] --> C[Clean + chunk<br/>by heading] --> D[Embed<br/>bge-m3] --> E[(Chroma<br/>+ BM25)]
+    subgraph Ingestion["Ingestion: run once"]
+        A["Official pages"] --> B["Scrape<br/>trafilatura"] --> C["Clean + chunk<br/>by heading"] --> D["Embed<br/>bge-m3"] --> E[("Chroma<br/>+ BM25")]
     end
-    subgraph Query [Query: per question]
-        Q[Question<br/>DE or EN] --> H[Hybrid search<br/>vector + BM25] --> R[Rerank<br/>top 20 to 5] --> G[Generate<br/>local LLM] --> ANS[Answer<br/>with citations]
+    subgraph Query["Query: per question"]
+        Q["Question<br/>DE or EN"] --> H["Hybrid search<br/>vector + BM25"] --> R["Rerank<br/>top 20 to 5"] --> G["Generate<br/>local LLM"] --> ANS["Answer<br/>with citations"]
     end
     E -.-> H
+```
 
 ## Tech stack
 

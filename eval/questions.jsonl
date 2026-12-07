@@ -1,0 +1,48 @@
+{"question": "Welches Mindestgehalt brauche ich für die Blaue Karte?", "expected_url": "https://www.make-it-in-germany.com/de/visum-anerkennung/visaarten/blaue-karte-eu"}
+{"question": "How do I apply for opportunity card", "expected_urls": ["https://www.make-it-in-germany.com/en/visa-recognition/opportunity-card", "https://www.make-it-in-germany.com/en/visa-recognition/opportunity-card/job-search", "https://www.make-it-in-germany.com/de/visum-anerkennung/chancenkarte", "https://www.make-it-in-germany.com/de/visum-anerkennung/chancenkarte/jobsuche"]}
+{"question": "Wie beantrage ich die Chancenkarte?", "expected_urls": ["https://www.make-it-in-germany.com/en/visa-recognition/opportunity-card", "https://www.make-it-in-germany.com/en/visa-recognition/opportunity-card/job-search", "https://www.make-it-in-germany.com/de/visum-anerkennung/chancenkarte", "https://www.make-it-in-germany.com/de/visum-anerkennung/chancenkarte/jobsuche"]}
+{"question": "What are the first steps for starting to apply in Germany", "expected_url": "https://www.bamf.de/EN/Themen/MigrationAufenthalt/ZuwandererDrittstaaten/Migrathek/ErsteSchritte/ersteschritte-node.html"}
+{"question": "What are the different tax classes in Germany", "expected_url": "https://germantaxes.de/tax-tips/tax-classes-in-germany/"}
+{"question": "Welche Steuerklassen gibt es in Deutschland?", "expected_url": "https://germantaxes.de/tax-tips/tax-classes-in-germany/"}
+{"question": "What documents do I need for my anmeldung?", "expected_url": "https://www.make-it-in-germany.com/de/ankommen-bleiben/erste-schritte/wohnung-finden-anmelden"}
+{"question": "Welche Unterlagen benötige ich für meine Anmeldung?", "expected_url": "https://www.make-it-in-germany.com/de/ankommen-bleiben/erste-schritte/wohnung-finden-anmelden"}
+{"question": "How do I register my apartment for radio tax?", "expected_url": "https://www.rundfunkbeitrag.de/buergerinnen-und-buerger/informationen"}
+{"question": "Wie melde ich meine Wohnung für den Rundfunkbeitrag an?", "expected_url": "https://www.rundfunkbeitrag.de/buergerinnen-und-buerger/informationen"}
+{"question": "what is tax-identification number in Germany?", "expected_url": "https://www.bzst.de/DE/Privatpersonen/SteuerlicheIdentifikationsnummer/steuerlicheidentifikationsnummer_node.html"}
+{"question": "Was ist eine Steueridentifikationsnummer in Deutschland?", "expected_url": "https://www.bzst.de/DE/Privatpersonen/SteuerlicheIdentifikationsnummer/steuerlicheidentifikationsnummer_node.html"}
+{"question": "How do I apply for residence permit card?", "expected_url": "https://willkommenszentrum.berlin.de/glossary/aufenthaltserlaubnis"}
+{"question": "Wie beantrage ich eine Aufenthaltserlaubniskarte?", "expected_url": "https://willkommenszentrum.berlin.de/glossary/aufenthaltserlaubnis"}
+{"question": "What documents are needed for driving license?", "expected_url": "https://service.berlin.de/dienstleistung/121627/"}
+{"question": "Welche Unterlagen werden für den Führerschein benötigt?", "expected_url": "https://service.berlin.de/dienstleistung/121627/"}
+{"question": "What is ausbildung and how do I apply for it?", "expected_url": "https://www.make-it-in-germany.com/de/studium-ausbildung/ausbildung-in-deutschland"}
+{"question": "Was ist eine Ausbildung und wie bewerbe ich mich dafür?", "expected_url": "https://www.make-it-in-germany.com/de/studium-ausbildung/ausbildung-in-deutschland"}
+{"question": "Wie kann ich Deutsch lernen?", "expected_url": "https://www.make-it-in-germany.com/en/arriving-living/learn-german-integration"}
+{"question": "How can I learn German?", "expected_url": "https://www.make-it-in-germany.com/en/arriving-living/learn-german-integration"}
+{"question": "How can I find german language classes in my city?", "expected_url": "https://www.make-it-in-germany.com/en/arriving-living/learn-german-integration"}
+{"question": "Wie kann ich in meiner Stadt Deutschkurse finden?", "expected_url": "https://www.make-it-in-germany.com/en/arriving-living/learn-german-integration"}
+{"question": "Where do I apply for student visa?", "expected_urls": ["https://www.make-it-in-germany.com/en/visa-recognition/visa-types/studying", "https://www.make-it-in-germany.com/de/visum-anerkennung/visaarten/studieren"]}
+{"question": "Wo beantrage ich ein Studentenvisum?", "expected_urls": ["https://www.make-it-in-germany.com/en/visa-recognition/visa-types/studying", "https://www.make-it-in-germany.com/de/visum-anerkennung/visaarten/studieren"]}
+{"question": "Which health insurance is btter? public or private?", "expected_url": "https://www.bundesgesundheitsministerium.de/en/themen/krankenversicherung/online-ratgeber-krankenversicherung/krankenversicherung/statutory-health-insurance-shi"}
+{"question": "Welche Krankenversicherung ist besser? gesetzlich oder privat?", "expected_url": "https://www.bundesgesundheitsministerium.de/en/themen/krankenversicherung/online-ratgeber-krankenversicherung/krankenversicherung/statutory-health-insurance-shi"}
+{"question": "What are the unemployment benefits?", "expected_url": "https://www.arbeitsagentur.de/arbeitslos-arbeit-finden/arbeitslosengeld/finanzielle-hilfen/arbeitslosengeld-anspruch-hoehe-dauer"}
+{"question": "Was umfasst das Arbeitslosengeld?", "expected_url": "https://www.arbeitsagentur.de/arbeitslos-arbeit-finden/arbeitslosengeld/finanzielle-hilfen/arbeitslosengeld-anspruch-hoehe-dauer"}
+{"question": "Wie eröffnet man ein Bankkonto in Deutschland?", "expected_url": "https://www.make-it-in-germany.com/en/arriving-living/getting-started/open-bank-account"}
+{"question": "Which bank is best for students in Germany", "expected_url": "https://www.make-it-in-germany.com/en/arriving-living/getting-started/open-bank-account"}
+{"question": "Welche Versicherungen brauche ich in Deutschland außer der Krankenversicherung?", "expected_url": "https://www.make-it-in-germany.com/de/ankommen-bleiben/erste-schritte/weitere-versicherungen"}
+{"question": "What insurance do I need in Germany besides health insurance?", "expected_url": "https://www.make-it-in-germany.com/en/arriving-living/getting-started/other-insurances"}
+{"question": "Wie gründe ich ein Unternehmen in Deutschland?", "expected_url": "https://www.make-it-in-germany.com/en/working-in-germany/starting-business"}
+{"question": "How do I start a business in Germany?", "expected_url": "https://www.make-it-in-germany.com/en/working-in-germany/starting-business"}
+{"question": "What documents do I need to open a business in Germany?", "expected_url": "https://www.make-it-in-germany.com/en/working-in-germany/starting-business"}
+{"question": "Do I need German skills for the Opportunity Card?", "expected_urls": ["https://www.make-it-in-germany.com/en/visa-recognition/opportunity-card", "https://www.make-it-in-germany.com/en/visa-recognition/opportunity-card/job-search", "https://www.make-it-in-germany.com/de/visum-anerkennung/chancenkarte", "https://www.make-it-in-germany.com/de/visum-anerkennung/chancenkarte/jobsuche"]}
+{"question": "Welche Deutschkenntnisse brauche ich für die Chancenkarte?", "expected_urls": ["https://www.make-it-in-germany.com/en/visa-recognition/opportunity-card", "https://www.make-it-in-germany.com/en/visa-recognition/opportunity-card/job-search", "https://www.make-it-in-germany.com/de/visum-anerkennung/chancenkarte", "https://www.make-it-in-germany.com/de/visum-anerkennung/chancenkarte/jobsuche"]}
+{"question": "What do I need to do before I start working in Germany", "expected_urls": ["https://www.arbeitsagentur.de/en/working-in-germany/what-you-need-to-do"]}
+{"question": "Was muss ich erledigen, bevor ich in Deutschland anfange zu arbeiten?", "expected_urls": ["https://www.arbeitsagentur.de/en/working-in-germany/what-you-need-to-do"]}
+{"question": "Do I need German skills for the Opportunity Card?", "expected_urls": ["https://www.make-it-in-germany.com/en/visa-recognition/opportunity-card", "https://www.make-it-in-germany.com/en/visa-recognition/opportunity-card/job-search", "https://www.make-it-in-germany.com/de/visum-anerkennung/chancenkarte", "https://www.make-it-in-germany.com/de/visum-anerkennung/chancenkarte/jobsuche"]}
+{"question": "Welche Deutschkenntnisse brauche ich für die Chancenkarte?", "expected_urls": ["https://www.make-it-in-germany.com/en/visa-recognition/opportunity-card", "https://www.make-it-in-germany.com/en/visa-recognition/opportunity-card/job-search", "https://www.make-it-in-germany.com/de/visum-anerkennung/chancenkarte", "https://www.make-it-in-germany.com/de/visum-anerkennung/chancenkarte/jobsuche"]}
+{"question": "What do I need to do before I start working in Germany", "expected_urls": ["https://www.arbeitsagentur.de/en/working-in-germany/what-you-need-to-do"]}
+{"question": "Was muss ich erledigen, bevor ich in Deutschland anfange zu arbeiten?", "expected_urls": ["https://www.arbeitsagentur.de/en/working-in-germany/what-you-need-to-do"]}
+
+
+
+
+

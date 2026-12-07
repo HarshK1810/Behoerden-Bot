@@ -1,6 +1,7 @@
 .venv/
 __pycache__/
-data/
+data/*
+!data/chunks.jsonl
 *.pyc
 .env
 *.mp4

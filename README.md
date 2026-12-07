@@ -1,6 +1,7 @@
 # Behörden-Bot 🇩🇪
 
 **A bilingual (German / English) question-answering assistant for German bureaucracy, built with Retrieval-Augmented Generation (RAG). It runs fully locally: no data leaves your machine.**
+**Live demo:** https://behoerden-bot.streamlit.app
 
 Ask about the Anmeldung, the EU Blue Card, the Opportunity Card, tax IDs, health insurance or Kindergeld, in German or English, and get a short answer with links to the official government pages it came from.
 
